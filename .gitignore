@@ -1,0 +1,16 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# Environment files
+.env
+
+# Data directories
+data/sources/
+data/chroma/
+
+# Node modules and build artifacts (if you later add a web bundle)
+node_modules/
+
+# Docker build caches
+*.log
